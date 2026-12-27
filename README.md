@@ -23,7 +23,7 @@ The project was built as a deep exploration of software design patterns, applyin
 
 ## Demo
 
-[Watch the demo video](Demo/JarynDemo.mp4)
+https://github.com/user-attachments/assets/6d4dddd3-ab61-41d5-8dcb-61664fa3d201
 
 ---
 
